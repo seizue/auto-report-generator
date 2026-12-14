@@ -8,9 +8,9 @@ AI-powered report generator that transforms raw text into professional reports w
 
 - **Frontend**: Deployed on Vercel
 - **Backend**: Deployed on Render
-- **Database**: PostgreSQL on Render
+- **Database**: PostgreSQL on Render (currently unavailable)
 
-> Note: First request may take 30-60 seconds as the free tier backend spins up from sleep.
+> Note: The database is currently unavailable because it has reached the Render free-tier storage limit. As a result, features requiring database access, including report generation, may not function properly.
 
 ## Features
 
